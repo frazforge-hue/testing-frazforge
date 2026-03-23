@@ -1892,10 +1892,9 @@ Contact Section
     max-width: 400px;
   }
   @media(max-width: 1440px){
-      .order-cta{
+.order-cta{
     padding: 10px 20px;
     font-size: var(--font-lg);
-  }
   }
 }
 
