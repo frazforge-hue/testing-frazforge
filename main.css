@@ -1891,6 +1891,11 @@ Contact Section
     width: 100%;
     max-width: 400px;
   }
-  
+  @media(max-width: 1440px){
+      .order-cta{
+    padding: 10px 20px;
+    font-size: var(--font-lg);
+  }
+  }
 }
 
